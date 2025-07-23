@@ -50,4 +50,4 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "importmap-rails", "~> 2.1"
+gem "importmap-rails", "~> 2.2"
